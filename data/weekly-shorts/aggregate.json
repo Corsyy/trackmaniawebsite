@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:53:05.645Z",
+  "generatedAt": "2026-12-07T12:54:46.077Z",
   "players": [
     {
       "accountId": "da2b3afe-7610-4d1a-a45c-1430dfbacf86",
@@ -28587,7 +28587,7 @@
       "accountId": "79d49e8f-5126-474a-9648-34e72ebbe255",
       "player": "Kaashaas",
       "wins": 0,
-      "wrs": 1,
+      "wrs": 0,
       "top5": 13,
       "totalPoints": 689352,
       "weeksPlayed": 63,
@@ -28911,14 +28911,7 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [
-        {
-          "week": 104,
-          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "timeMs": null,
-          "rawRank": 1
-        }
-      ],
+      "wrWeeks": [],
       "top5Weeks": [
         {
           "week": 15,
@@ -29007,9 +29000,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 1,
+          "rank": 2,
           "timeMs": null,
-          "rawRank": 1
+          "rawRank": 2
         }
       ],
       "aliases": [],
@@ -34588,7 +34581,7 @@
       "accountId": "cf0ca8c0-78ef-4a79-a414-98dfd22ab4da",
       "player": "iFusical",
       "wins": 0,
-      "wrs": 0,
+      "wrs": 1,
       "top5": 12,
       "totalPoints": 650976,
       "weeksPlayed": 81,
@@ -35002,7 +34995,14 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [],
+      "wrWeeks": [
+        {
+          "week": 104,
+          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
+          "timeMs": null,
+          "rawRank": 1
+        }
+      ],
       "top5Weeks": [
         {
           "week": 18,
@@ -35084,9 +35084,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 2,
+          "rank": 1,
           "timeMs": null,
-          "rawRank": 2
+          "rawRank": 1
         }
       ],
       "aliases": [],
@@ -51999,7 +51999,7 @@
       "player": "Sr.Cubie",
       "wins": 0,
       "wrs": 0,
-      "top5": 2,
+      "top5": 1,
       "totalPoints": 536884,
       "weeksPlayed": 73,
       "bestWeeklyScore": 26974,
@@ -52380,13 +52380,6 @@
           "rank": 2,
           "timeMs": 13491,
           "rawRank": 2
-        },
-        {
-          "week": 104,
-          "mapUid": "jW7atSOZQBL5xcowCIAUGIw5mqm",
-          "rank": 5,
-          "timeMs": null,
-          "rawRank": 5
         }
       ],
       "aliases": [],
@@ -64158,7 +64151,7 @@
       "player": "Fiffous",
       "wins": 0,
       "wrs": 0,
-      "top5": 0,
+      "top5": 1,
       "totalPoints": 481878,
       "weeksPlayed": 86,
       "bestWeeklyScore": 10293,
@@ -64597,7 +64590,15 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [],
+      "top5Weeks": [
+        {
+          "week": 104,
+          "mapUid": "jW7atSOZQBL5xcowCIAUGIw5mqm",
+          "rank": 5,
+          "timeMs": null,
+          "rawRank": 5
+        }
+      ],
       "aliases": [],
       "countryCode": "FR",
       "countryName": "France"
