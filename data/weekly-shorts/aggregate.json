@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:52:36.344Z",
+  "generatedAt": "2026-12-08T17:50:49.570Z",
   "players": [
     {
       "accountId": "da2b3afe-7610-4d1a-a45c-1430dfbacf86",
@@ -18701,8 +18701,8 @@
       "accountId": "7e7d061c-78e0-4c67-ad44-032adbf172e5",
       "player": "Jonasn253",
       "wins": 0,
-      "wrs": 0,
-      "top5": 11,
+      "wrs": 1,
+      "top5": 12,
       "totalPoints": 837439,
       "weeksPlayed": 82,
       "bestWeeklyScore": 30056,
@@ -19120,7 +19120,14 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [],
+      "wrWeeks": [
+        {
+          "week": 104,
+          "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
+          "timeMs": null,
+          "rawRank": 1
+        }
+      ],
       "top5Weeks": [
         {
           "week": 41,
@@ -19198,6 +19205,13 @@
           "rank": 4,
           "timeMs": 14475,
           "rawRank": 4
+        },
+        {
+          "week": 104,
+          "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
+          "rank": 1,
+          "timeMs": null,
+          "rawRank": 1
         }
       ],
       "aliases": [],
@@ -22236,9 +22250,9 @@
         {
           "week": 104,
           "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "rank": 2,
+          "rank": 3,
           "timeMs": null,
-          "rawRank": 2
+          "rawRank": 3
         }
       ],
       "aliases": [],
@@ -24647,9 +24661,9 @@
         {
           "week": 104,
           "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "rank": 4,
+          "rank": 5,
           "timeMs": null,
-          "rawRank": 4
+          "rawRank": 5
         }
       ],
       "aliases": [
@@ -35540,7 +35554,7 @@
       "accountId": "edf486f4-ae0c-4fe3-b4c3-e9135a3156ab",
       "player": "Verezz",
       "wins": 0,
-      "wrs": 1,
+      "wrs": 0,
       "top5": 6,
       "totalPoints": 636979,
       "weeksPlayed": 75,
@@ -35924,14 +35938,7 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [
-        {
-          "week": 104,
-          "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "timeMs": null,
-          "rawRank": 1
-        }
-      ],
+      "wrWeeks": [],
       "top5Weeks": [
         {
           "week": 47,
@@ -35964,9 +35971,9 @@
         {
           "week": 104,
           "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "rank": 1,
+          "rank": 2,
           "timeMs": null,
-          "rawRank": 1
+          "rawRank": 2
         },
         {
           "week": 104,
@@ -223965,7 +223972,7 @@
       "player": "csmarki",
       "wins": 0,
       "wrs": 0,
-      "top5": 1,
+      "top5": 0,
       "totalPoints": 232658,
       "weeksPlayed": 41,
       "bestWeeklyScore": 15120,
@@ -224179,15 +224186,7 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [
-        {
-          "week": 104,
-          "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "rank": 5,
-          "timeMs": null,
-          "rawRank": 5
-        }
-      ],
+      "top5Weeks": [],
       "aliases": [],
       "countryCode": "HU",
       "countryName": "Hungary"
@@ -423500,9 +423499,9 @@
         {
           "week": 104,
           "mapUid": "VSzuC66VNPPuo6RwjFKqAZmB1_1",
-          "rank": 3,
+          "rank": 4,
           "timeMs": null,
-          "rawRank": 3
+          "rawRank": 4
         }
       ],
       "aliases": [],
