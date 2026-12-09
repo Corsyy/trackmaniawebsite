@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:57:16.442Z",
+  "generatedAt": "2026-12-09T13:53:25.324Z",
   "players": [
     {
       "accountId": "da2b3afe-7610-4d1a-a45c-1430dfbacf86",
@@ -27054,7 +27054,7 @@
       "accountId": "715d87d3-9ffe-4fb1-9813-b3c95978b093",
       "player": "DarrahTM",
       "wins": 2,
-      "wrs": 4,
+      "wrs": 5,
       "top5": 15,
       "totalPoints": 701488,
       "weeksPlayed": 46,
@@ -27317,6 +27317,12 @@
         },
         {
           "week": 104,
+          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
+          "timeMs": null,
+          "rawRank": 1
+        },
+        {
+          "week": 104,
           "mapUid": "30qWe6TkgiIon_oXTgBP3MAMpk6",
           "timeMs": null,
           "rawRank": 1
@@ -27417,9 +27423,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 2,
+          "rank": 1,
           "timeMs": null,
-          "rawRank": 2
+          "rawRank": 1
         },
         {
           "week": 104,
@@ -35131,9 +35137,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 3,
+          "rank": 2,
           "timeMs": null,
-          "rawRank": 3
+          "rawRank": 2
         }
       ],
       "aliases": [],
@@ -63549,9 +63555,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 4,
+          "rank": 3,
           "timeMs": null,
-          "rawRank": 4
+          "rawRank": 3
         }
       ],
       "aliases": [],
@@ -315080,9 +315086,9 @@
         {
           "week": 104,
           "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 5,
+          "rank": 4,
           "timeMs": null,
-          "rawRank": 5
+          "rawRank": 4
         }
       ],
       "aliases": [],
@@ -794655,8 +794661,8 @@
       "accountId": "6c9a5881-1df1-41f5-9679-f90e25497711",
       "player": "sGertfhesdferg",
       "wins": 0,
-      "wrs": 1,
-      "top5": 1,
+      "wrs": 0,
+      "top5": 0,
       "totalPoints": 40504,
       "weeksPlayed": 1,
       "bestWeeklyScore": 40504,
@@ -794669,23 +794675,8 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [
-        {
-          "week": 104,
-          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "timeMs": null,
-          "rawRank": 1
-        }
-      ],
-      "top5Weeks": [
-        {
-          "week": 104,
-          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
-          "rank": 1,
-          "timeMs": null,
-          "rawRank": 1
-        }
-      ],
+      "wrWeeks": [],
+      "top5Weeks": [],
       "aliases": [],
       "countryCode": "SE",
       "countryName": "Sweden"
@@ -990658,7 +990649,7 @@
       "player": "Flopsieflop10",
       "wins": 0,
       "wrs": 0,
-      "top5": 0,
+      "top5": 1,
       "totalPoints": 22259,
       "weeksPlayed": 4,
       "bestWeeklyScore": 10221,
@@ -990687,7 +990678,15 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [],
+      "top5Weeks": [
+        {
+          "week": 104,
+          "mapUid": "2G11K0z7TugwSRAYgeDPgjnqHpc",
+          "rank": 5,
+          "timeMs": null,
+          "rawRank": 5
+        }
+      ],
       "aliases": [],
       "countryCode": "NL",
       "countryName": "Netherlands"
