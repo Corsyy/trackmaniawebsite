@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:00:17.121Z",
+  "generatedAt": "2026-12-14T08:58:36.091Z",
   "players": [
     {
       "accountId": "da2b3afe-7610-4d1a-a45c-1430dfbacf86",
@@ -130316,7 +130316,7 @@
       "player": "PlinkTM",
       "wins": 0,
       "wrs": 0,
-      "top5": 0,
+      "top5": 1,
       "totalPoints": 335739,
       "weeksPlayed": 67,
       "bestWeeklyScore": 10690,
@@ -130660,7 +130660,15 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [],
+      "top5Weeks": [
+        {
+          "week": 105,
+          "mapUid": "XjEB0o1gX4btG8YNFOnFkJ7vPp0",
+          "rank": 5,
+          "timeMs": null,
+          "rawRank": 5
+        }
+      ],
       "aliases": [],
       "countryCode": "AE",
       "countryName": "United Arab Emirates"
@@ -285981,7 +285989,7 @@
       "player": "fuzzyhairball",
       "wins": 0,
       "wrs": 0,
-      "top5": 1,
+      "top5": 0,
       "totalPoints": 194275,
       "weeksPlayed": 30,
       "bestWeeklyScore": 19014,
@@ -286140,15 +286148,7 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [
-        {
-          "week": 105,
-          "mapUid": "XjEB0o1gX4btG8YNFOnFkJ7vPp0",
-          "rank": 5,
-          "timeMs": null,
-          "rawRank": 5
-        }
-      ],
+      "top5Weeks": [],
       "aliases": [],
       "countryCode": "GB",
       "countryName": "United Kingdom"
