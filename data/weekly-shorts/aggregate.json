@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:43:55.728Z",
+  "generatedAt": "2026-12-16T22:43:41.008Z",
   "players": [
     {
       "accountId": "083ff8a9-ff45-4cf9-b7cf-8fc601aa656e",
@@ -1838,9 +1838,9 @@
         {
           "week": 105,
           "mapUid": "CTwDsLcv2pvN4Q3EfL217bn3K0l",
-          "rank": 2,
+          "rank": 3,
           "timeMs": null,
-          "rawRank": 2
+          "rawRank": 3
         }
       ],
       "aliases": [],
@@ -19897,7 +19897,7 @@
       "accountId": "715d87d3-9ffe-4fb1-9813-b3c95978b093",
       "player": "DarrahTM",
       "wins": 2,
-      "wrs": 6,
+      "wrs": 5,
       "top5": 20,
       "totalPoints": 814907,
       "weeksPlayed": 47,
@@ -20174,12 +20174,6 @@
           "mapUid": "30qWe6TkgiIon_oXTgBP3MAMpk6",
           "timeMs": 9141,
           "rawRank": 1
-        },
-        {
-          "week": 105,
-          "mapUid": "CTwDsLcv2pvN4Q3EfL217bn3K0l",
-          "timeMs": null,
-          "rawRank": 1
         }
       ],
       "top5Weeks": [
@@ -20319,9 +20313,9 @@
         {
           "week": 105,
           "mapUid": "CTwDsLcv2pvN4Q3EfL217bn3K0l",
-          "rank": 1,
+          "rank": 2,
           "timeMs": null,
-          "rawRank": 1
+          "rawRank": 2
         }
       ],
       "aliases": [],
@@ -303121,7 +303115,7 @@
       "accountId": "1a8d1465-002c-4097-bdc0-b2bf640d9a71",
       "player": "StephenMogo",
       "wins": 0,
-      "wrs": 0,
+      "wrs": 1,
       "top5": 1,
       "totalPoints": 185967,
       "weeksPlayed": 28,
@@ -303270,14 +303264,21 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [],
+      "wrWeeks": [
+        {
+          "week": 105,
+          "mapUid": "CTwDsLcv2pvN4Q3EfL217bn3K0l",
+          "timeMs": null,
+          "rawRank": 1
+        }
+      ],
       "top5Weeks": [
         {
           "week": 105,
           "mapUid": "CTwDsLcv2pvN4Q3EfL217bn3K0l",
-          "rank": 3,
+          "rank": 1,
           "timeMs": null,
-          "rawRank": 3
+          "rawRank": 1
         }
       ],
       "aliases": [],
@@ -494291,7 +494292,7 @@
       "player": "Lunar.._",
       "wins": 0,
       "wrs": 0,
-      "top5": 2,
+      "top5": 1,
       "totalPoints": 103099,
       "weeksPlayed": 12,
       "bestWeeklyScore": 19956,
@@ -494367,13 +494368,6 @@
           "rank": 3,
           "timeMs": 17165,
           "rawRank": 3
-        },
-        {
-          "week": 105,
-          "mapUid": "COUqOCXuIUzfTynxqbWWmNBGMck",
-          "rank": 5,
-          "timeMs": null,
-          "rawRank": 5
         }
       ],
       "aliases": [],
@@ -1447489,7 +1447483,7 @@
       "player": "atrick.",
       "wins": 0,
       "wrs": 0,
-      "top5": 0,
+      "top5": 1,
       "totalPoints": 4404,
       "weeksPlayed": 1,
       "bestWeeklyScore": 4404,
@@ -1447503,7 +1447497,15 @@
       ],
       "weeksWon": [],
       "wrWeeks": [],
-      "top5Weeks": [],
+      "top5Weeks": [
+        {
+          "week": 105,
+          "mapUid": "COUqOCXuIUzfTynxqbWWmNBGMck",
+          "rank": 5,
+          "timeMs": null,
+          "rawRank": 5
+        }
+      ],
       "aliases": [],
       "countryCode": "BB",
       "countryName": "Barbados"
