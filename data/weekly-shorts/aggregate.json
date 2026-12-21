@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T17:43:44.883Z",
+  "generatedAt": "2026-12-21T18:43:38.624Z",
   "players": [
     {
       "accountId": "083ff8a9-ff45-4cf9-b7cf-8fc601aa656e",
@@ -37423,7 +37423,7 @@
       "accountId": "f6465c61-60ff-4776-a41a-d83b2a06f315",
       "player": "vx.milan",
       "wins": 1,
-      "wrs": 0,
+      "wrs": 1,
       "top5": 13,
       "totalPoints": 640722,
       "weeksPlayed": 54,
@@ -37704,7 +37704,14 @@
       "weeksWon": [
         97
       ],
-      "wrWeeks": [],
+      "wrWeeks": [
+        {
+          "week": 106,
+          "mapUid": "JVNv3JJ7txvsCL4eNDOHo4PVgm8",
+          "timeMs": null,
+          "rawRank": 1
+        }
+      ],
       "top5Weeks": [
         {
           "week": 47,
@@ -37793,9 +37800,9 @@
         {
           "week": 106,
           "mapUid": "JVNv3JJ7txvsCL4eNDOHo4PVgm8",
-          "rank": 2,
+          "rank": 1,
           "timeMs": null,
-          "rawRank": 2
+          "rawRank": 1
         }
       ],
       "aliases": [],
@@ -373652,7 +373659,7 @@
       "accountId": "15c779c7-4738-4bf9-8e8e-cfe09ae1065c",
       "player": "Cooldude123r",
       "wins": 0,
-      "wrs": 1,
+      "wrs": 0,
       "top5": 1,
       "totalPoints": 150868,
       "weeksPlayed": 25,
@@ -373786,21 +373793,14 @@
         }
       ],
       "weeksWon": [],
-      "wrWeeks": [
-        {
-          "week": 106,
-          "mapUid": "JVNv3JJ7txvsCL4eNDOHo4PVgm8",
-          "timeMs": null,
-          "rawRank": 1
-        }
-      ],
+      "wrWeeks": [],
       "top5Weeks": [
         {
           "week": 106,
           "mapUid": "JVNv3JJ7txvsCL4eNDOHo4PVgm8",
-          "rank": 1,
+          "rank": 2,
           "timeMs": null,
-          "rawRank": 1
+          "rawRank": 2
         }
       ],
       "aliases": [],
